@@ -1,6 +1,6 @@
 # Soham Banerjee
 
-AI Engineer at Hexaware Technologies in Jersey City. I build agentic pipelines for data engineering on Databricks. Outside work I build tooling for agentic coding and enter hackathons: four between August and November 2026, including a first place at AI Tinkerers NYC. The common thread is measurement: an agent's output, my own tools included, doesn't count until something has checked it.
+AI Engineer at Hexaware Technologies in Jersey City. I build agentic pipelines for data engineering on Databricks. Outside work I build tooling for agentic coding and enter hackathons: five between August and November 2026, including a first place at AI Tinkerers NYC. The common thread is measurement: an agent's output, my own tools included, doesn't count until something has checked it.
 
 M.S. Computer Science, NJIT. Undergrad in Genetics with a CS minor, Rutgers. Databricks Certified Data Engineer Associate and Generative AI Engineer Associate. Long term I want to work on human longevity, and I think better methods for pulling signal out of large genomic datasets will be part of getting there.
 
@@ -34,7 +34,15 @@ Mines my Claude Code session history for recurring workflows, proposes a skill (
 
 ## Hackathons
 
-All four with [Arjun Pillai](https://github.com/pillaiarjun).
+All five with [Arjun Pillai](https://github.com/pillaiarjun).
+
+### [Alice, an AI stylist you video-call](https://github.com/mhalpert/alice-gemini-hackathon)
+
+*[Gemini 4 NYC Hackathon](https://cerebralvalley.ai/e/gemini-4-nyc), Cerebral Valley and Google DeepMind, Nov 2026. Team of four. [Project page and demo video](https://cerebralvalley.ai/e/gemini-4-nyc/hackathon/gallery/64).*
+
+You video-call Alice before an occasion and tell her where you're going, your budget, and your sizes. She sees you on camera, builds three complete outfits from real products in real Shopify stores, shows the one you pick on you as a try-on, and fills real carts that you check out at each store. I owned the back end: store search, carts and checkout, the try-on and render pipeline, and the web server, with 44 of the repo's 132 commits. The repo carries its own evidence: more than 400 unit tests, a scripted shopper that makes a real call and grades seven checks, and a section on where it fails.
+
+`TypeScript` `Gemini 4` `Shopify`
 
 ### [Sasha, a live video stylist](https://nyc.aitinkerers.org/hackathons/h_bAzSFKh-g_w/entries/ht_7Kczx_iet08)
 
@@ -54,7 +62,7 @@ A forward test, so the model never sees the year it is scored on: train on the J
 
 ### [Scope](https://github.com/SohamBanerjee853/Scope-Agent)
 
-*[Agents, Everywhere](https://nyc.aitinkerers.org/hackathons/h_2KGgllpHf_k/showcase), the AI Tinkerers global hackathon with OpenAI, New York City, Sep 2026.*
+*[Agents, Everywhere](https://nyc.aitinkerers.org/hackathons/h_2KGgllpHf_k/showcase), the AI Tinkerers global hackathon with OpenAI, New York City, Sep 2026. [Project page](https://nyc.aitinkerers.org/hackathons/h_2KGgllpHf_k/entries/ht_kWJRpCjCI08).*
 
 Bounded permission review for coding agents: approve one narrow command scope with a budget instead of clicking through thirty separate prompts. Honest status: a prototype that does not yet work reliably end to end. I still think the idea is right.
 
@@ -62,7 +70,7 @@ Bounded permission review for coding agents: approve one narrow command scope wi
 
 ### [Block Watch](https://github.com/pillaiarjun/Blockwatch)
 
-*[NYC Vision Hack v.2](https://nyc.aitinkerers.org/hackathons/h_zvqhzy3dMEY/showcase), AI Tinkerers NYC with Google Cloud and Roboflow, Aug 2026.*
+*[NYC Vision Hack v.2](https://nyc.aitinkerers.org/hackathons/h_zvqhzy3dMEY/showcase), AI Tinkerers NYC with Google Cloud and Roboflow, Aug 2026. [Project page](https://nyc.aitinkerers.org/hackathons/h_zvqhzy3dMEY/entries/ht_HySG-YZZK58).*
 
 Point it at one NYC DOT traffic camera and it tells you in plain English what is happening on that block. An object detection model counts vehicles and pedestrians in each frame, and Gemini narrates the trend once a minute on a live dashboard. Shipped and deployed on Cloud Run during the event. My half was the vision loop: Roboflow detection tuned to catch crowds in tiny low-resolution frames, switching cameras at runtime, and the dashboard design.
 
